@@ -1,4 +1,4 @@
-# 🚀 Data Science & Machine Learning projectss
+# 🚀 Data Science & Machine Learning projects
 
 ## Welcome to my Data Science & Machine Learning Portfolio!
 
